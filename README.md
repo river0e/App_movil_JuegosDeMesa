@@ -1,74 +1,76 @@
-# 🎲 Colección de Juegos de Mesa
+🎲 Colección de Juegos de Mesa
 
-Una web interactiva para gestionar tu colección de juegos de mesa y tu lista de deseos, con búsqueda, filtros y exportación/importación de datos.  
+Una web interactiva instalable como app móvil (PWA) para gestionar tu colección de juegos de mesa y tu lista de deseos, con búsqueda, filtros y exportación/importación de datos.
 
----
+💻 Tecnologías utilizadas
 
-## 💻 Tecnologías utilizadas
+🌐 HTML5 → estructura semántica y accesible.
 
-<div style="display:flex; flex-direction:column; gap:10px;">
+🎨 CSS3 → variables para un diseño consistente + responsive.
 
-### 🌐 HTML5
-🟦 Estructura semántica y accesible para todos los usuarios.
+⚡ JavaScript (ES6) → lógica de filtros, búsqueda, exportación/importación.
 
-### 🎨 CSS3
-🟩 Variables CSS para un diseño consistente.  
-🟩 Diseño responsive para adaptarse a cualquier dispositivo.  
-🟩 Animaciones y efectos visuales en hexágonos y tarjetas de juegos.
+💾 IndexedDB → Base de datos local del navegador para almacenar tu colección de juegos.  
 
-### ⚡ JavaScript (ES6)
-🟨 Interactividad completa: mover juegos a la lista de deseados, filtros y búsqueda.  
-🟨 Manipulación del DOM para mostrar la colección de forma intuitiva.  
-🟨 Exportación e importación de datos en JSON.
+📱 PWA (Progressive Web App) → instalable en móviles y funciona offline.
 
-### 💾 LocalStorage
-🟪 Guarda tu colección y lista de deseos directamente en el navegador.  
-🟪 Sin necesidad de base de datos externa, tus datos permanecen privados en tu equipo.
+📂 Funcionalidades principales
 
-</div>
+Añadir, eliminar y editar juegos en tu colección.
 
----
+Mover juegos a la lista de deseados y viceversa.
 
-## 📂 Funcionalidades principales
+Filtros por nombre, jugadores y duración.
 
-- Añadir, eliminar y editar juegos en tu colección.  
-- Mover juegos a la lista de deseados y viceversa.  
-- Filtros por nombre, número de jugadores y duración.  
-- Exportación e importación de tu colección en formato JSON.  
-- Modal con detalles completos de cada juego.
+Exportación e importación en JSON.
 
----
+Modal con detalles completos de cada juego.
 
-## 🎯 Objetivo
+📱 Instalable en móviles y ordenadores como app.
 
-Crear una herramienta fácil de usar y visualmente atractiva para gestionar tus juegos de mesa, perfecta para coleccionistas y jugadores casuales.
+🔌 Funciona sin conexión gracias al Service Worker.
 
----
+📲 Instalación como App (PWA)
+🔹 En Android (Chrome / Edge):
 
-## 🌐 Demo en vivo
+Abre la web desde tu navegador.
 
-Puedes visitar la web interactiva de la colección de juegos de mesa aquí:
+Toca el menú ⋮ (arriba a la derecha).
 
-[Ver la web](https://river0e.github.io/BBDD_JuegosDeMesa/)
+Selecciona “Instalar aplicación” o “Añadir a pantalla de inicio”.
 
-Explora la colección, añade juegos a tus deseados, filtra y busca tus juegos favoritos, ¡todo desde tu navegador!
+Listo 🎉 tendrás un icono en tu móvil como si fuera una app nativa.
 
---- 
+🔹 En iOS (Safari):
 
+Abre la web en Safari.
 
-## Licencia
+Pulsa el botón Compartir (⬆️).
 
-**Copyright © 2025 river0e**
+Selecciona “Añadir a pantalla de inicio”.
 
-Todos los derechos reservados.  
+¡La app aparecerá en tu pantalla de inicio con su icono!
 
-Este proyecto web de **Colección de Juegos de Mesa** es propiedad exclusiva del autor.  
+📌 Puedes usarla desde el navegador o instalarla como app en tu móvil.
 
-❌ **No se permite:**
-- Usar el código o los archivos para proyectos propios o comerciales sin permiso.
-- Modificar, redistribuir o publicar el código en otro repositorio o página web.
+🎯 Objetivo
 
-✅ **Se permite:**
-- Visualizar el proyecto y usarlo para fines personales sin distribución ni modificación del código.
+Crear una herramienta fácil de usar y visualmente atractiva para coleccionistas y jugadores de mesa, disponible tanto en escritorio como en móviles.
 
-Para cualquier uso distinto al personal, **contacta con el autor** para solicitar autorización.
+📜 Licencia
+
+Copyright © 2025 river0e
+
+Todos los derechos reservados.
+
+❌ No se permite:
+
+Usar el código para proyectos propios o comerciales sin permiso.
+
+Modificar, redistribuir o publicar el código en otro repositorio.
+
+✅ Se permite:
+
+Visualizar y usar el proyecto para fines personales sin redistribución.
+
+Para cualquier otro uso, contacta con el autor.
